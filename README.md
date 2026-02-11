@@ -13,22 +13,27 @@ With Password & Permissions
 
 ## Note
 • copy .env.example to .env
+• PDF PASSWORD IS SET IN .env
 
 ## Modules
 
 1. Dummy Data UI
 2. Generate PDF 
 3. PDF
+4. Helper
+5. Generate PDF API
 
 ## To Test
 
+DOWNLOAD PDF WITH ENCRYPTION [PASSWORD & PERMISSION]
 1. Run php artisan serve
 2. GoTo http://127.0.0.1:8000/index
 3. Select Permission
 4. Generate PDF
 
-## NOTE:
-PDF PASSWORD IS SET IN .env
+GENERATE PDF VIA POSTMAN NO ENCRYPTION
+1. curl --location --request POST 'http://127.0.0.1:8000/api/invoice/1002/stream'
+
 
 ## License
 

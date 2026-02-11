@@ -18,7 +18,7 @@
         <div class="col-md-2"></div>
         <div class="col-md-8 p-3">
    
-            <h5 class="text-center">PDF GENERATE WITH SECURITY</h5>
+            <h5 class="text-center">PDF GENERATE WITH ENCRYPTION [PASSWORD & PERMISSION]</h5>
             <table class="table table-hover table-bordered table-striped">
                 <thead>
                     <tr>

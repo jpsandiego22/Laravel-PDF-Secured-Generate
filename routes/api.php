@@ -14,7 +14,7 @@ use Illuminate\Support\Facades\Route;
 | is assigned the "api" middleware group. Enjoy building your API!
 |
 */
-Route::post('/invoice/{id}/stream', [PdfController::class, 'downloadInvoice']);
+Route::POST('/invoice/{id}/stream', [PdfController::class, 'downloadInvoice_api']);
 
 
 Route::middleware('auth:sanctum')->get('/user', function (Request $request) {
